@@ -4,10 +4,10 @@ An exploratory and in-depth study of the e-commerce market in Brazil.
 ## 📚 About Project
 This particular business study focuses on the operations of `Target` in `Brazil` and provides insightful information about 100,000 orders placed between 2016 and 2018. 
 
-In this study, the given dataset has been analysed to extract valuable insights from various aspects of the business and to suggest actionable recommendations. `BigQuery` was used for writing SQL queries and fetching data from dataset. `PowerBI` and `Tableau` were used for creating visualisations.
+In this study, the given dataset has been analysed to extract valuable insights from various aspects of the business and to suggest actionable recommendations. `BigQuery` was used for writing SQL queries and fetching data from dataset.
 
 ## 📝 Project Report
-You can access the complete project report here - [Target]
+You can access the complete project report here - [Target](https://kanimozhi-km.github.io/Target_Case_Study/BusinessCase-Target_SQL.pdf)
 
 ## 🧾 About Data
 The dataset offers a comprehensive view of various dimensions including the order status, price, payment and freight performance, customer location, product attributes, and customer reviews.
